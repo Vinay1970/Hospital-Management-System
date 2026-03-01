@@ -1,0 +1,7 @@
+post http://localhost:4000/api/admin/login
+Content-Type: application/json
+
+{
+  "email":"admin@priscripto.com",
+  "password":"qwerty123"
+}
